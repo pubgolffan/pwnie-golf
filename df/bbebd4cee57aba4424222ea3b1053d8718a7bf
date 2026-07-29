@@ -1,0 +1,25 @@
+test/additional-coverage.test.js
+  s_ad4618e92be429::t_fa3e71210fe1ae 125,127,132-134
+  s_ad4618e92be429::t_9f7b4b6b763ea0 29,32
+  s_ad4618e92be429::t_e4b25ca176c485 1-25,27-28,30,34-124,126,128-131,135-187,189,196-278
+  s_ad4618e92be429::t_3f8bed53ff3b0f 188,190-195
+  s_ad4618e92be429::t_4496483708d993 26,31,33
+server/routes/reservations.js
+  s_ad4618e92be429::t_48a8dd10569bb9 50-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "dfbbebd4cee57aba4424222ea3b1053d8718a7bf",
+  "prompts": {},
+  "sessions": {
+    "s_ad4618e92be429": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "75e14183-197f-4cff-8988-fcfd4a9d4163",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "human_author": "pubgolffan <309920332+pubgolffan@users.noreply.github.com>"
+    }
+  }
+}
