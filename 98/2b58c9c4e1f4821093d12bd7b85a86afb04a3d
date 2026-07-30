@@ -1,0 +1,24 @@
+server/routes/reservations.js
+  s_4a7f0c17791e61::t_6cbabd7175206f 50-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.17",
+  "base_commit_sha": "982b58c9c4e1f4821093d12bd7b85a86afb04a3d",
+  "prompts": {},
+  "humans": {
+    "h_ad3083e9af5c11": {
+      "author": "pubgolffan <309920332+pubgolffan@users.noreply.github.com>"
+    }
+  },
+  "sessions": {
+    "s_4a7f0c17791e61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bf8c3715-12ea-4f97-b34f-f03906bc89c7",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "human_author": "pubgolffan <309920332+pubgolffan@users.noreply.github.com>"
+    }
+  }
+}
